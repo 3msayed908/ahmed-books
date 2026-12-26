@@ -1,6 +1,1 @@
-{
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://drive.google.com/file/d/14RRLpWvq8w-SdGR3FbAJ-UZWXfu0d3oY/view?usp=drivesdk",
-  "changelog": "إصلاح مكتبة نور: رجعت تشتغل زي أول نسخة، ولو الطريق المباشر اتحجب التطبيق بيجرّب الفتح جوه التطبيق لوحده. وكمان اتصلح فحص التحديثات."
-}
+{"apkUrl":"https://drive.google.com/file/d/1wnL_bl1dmha1C26rr9P5Oe6CujQJoXC6/view?usp=drivesdk","changelog":"إصلاح عصير الكتب: رجع يجيب الكتب بعد ما كان بيطلع فاضي. صفحة «الكل» بقت تجيب من كل المصادر بالتوازي ولو مصدر وقع الباقي يفضل شغال مع تنبيه باسمه. وصفحة تنزيلات جديدة زي Manga Store: بتحمل إيه ومنين، الحجم والسرعة والوقت المتبقي، إيقاف واستكمال وإلغاء وحذف، ومشاركة الكتاب المنزل PDF أو EPUB زي ما هو.","versionCode":4,"versionName":"1.0.3"}
