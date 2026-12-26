@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://drive.google.com/file/d/1CPlw6qSK7cjKg4Xk56N_ZPxQBNAnaUAX/view?usp=drivesdk",
-  "changelog": "أول نسخة: كتب وروايات عربية من مكتبة كتب وأبجد وصفحات هنداوي ومكتبة نور وعصير الكتب، تصفح وبحث وتنزيل على الواي فاي وقارئ PDF وEPUB."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://drive.google.com/file/d/1n9GPhmt0glsvMiewqalKptKTvVy7Dd2u/view?usp=drivesdk",
+  "changelog": "إصلاح المصادر: صفحات هنداوي ومكتبة نور بقوا يفتحوا جوه التطبيق، عصير الكتب اشتغل، الكتالوج كله بالسكرول مع العدد الكلي، وقراءة أبجد جوه التطبيق بتسجيل دخولك مرة واحدة."
 }
