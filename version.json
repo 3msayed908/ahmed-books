@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://drive.google.com/file/d/1n9GPhmt0glsvMiewqalKptKTvVy7Dd2u/view?usp=drivesdk",
-  "changelog": "إصلاح المصادر: صفحات هنداوي ومكتبة نور بقوا يفتحوا جوه التطبيق، عصير الكتب اشتغل، الكتالوج كله بالسكرول مع العدد الكلي، وقراءة أبجد جوه التطبيق بتسجيل دخولك مرة واحدة."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://drive.google.com/file/d/14RRLpWvq8w-SdGR3FbAJ-UZWXfu0d3oY/view?usp=drivesdk",
+  "changelog": "إصلاح مكتبة نور: رجعت تشتغل زي أول نسخة، ولو الطريق المباشر اتحجب التطبيق بيجرّب الفتح جوه التطبيق لوحده. وكمان اتصلح فحص التحديثات."
 }
